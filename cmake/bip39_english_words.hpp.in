@@ -1,0 +1,16 @@
+#pragma once
+
+#include <array>
+#include <string_view>
+
+namespace solanatools {
+namespace wallet {
+namespace bip39 {
+
+inline constexpr std::array<std::string_view, 2048> english_words = {
+    @SolanaTools_BIP39_ENGLISH_WORDS_LITERAL@
+};
+
+} // namespace bip39
+} // namespace wallet
+} // namespace solanatools
